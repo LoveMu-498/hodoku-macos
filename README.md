@@ -15,6 +15,15 @@
 公开源码：[LoveMu-498/hodoku-macos](https://github.com/LoveMu-498/hodoku-macos)。
 下载安装包：[Releases](https://github.com/LoveMu-498/hodoku-macos/releases)。
 
+<!-- capture-m2-reference -->
+## M2 回放协议参考演示
+
+[![M2 回放参考演示封面](docs/media/hodoku-m2-reference-preview.png)](https://github.com/user-attachments/assets/a5db6ddd-423d-44d0-ae8d-01aad6526883)
+
+[观看视频（约 11 秒）](https://github.com/user-attachments/assets/a5db6ddd-423d-44d0-ae8d-01aad6526883) · [协议草稿 PR #2](https://github.com/LoveMu-498/hodoku-macos/pull/2)
+
+用公开样本展示 Java 参考渲染器如何从部分显示切换到冻结预览。该演示不代表已发布的 HoDoKu 应用已集成 M2。
+
 ## 2.3.3 亮点
 
 - T/P/L/S 预览与擦除入口统一，单击立即反馈，双击回退后执行对应动作。
