@@ -18,7 +18,7 @@
 <!-- capture-readme-demo -->
 ## HoDoKu 2.3.4 批注演示
 
-[![演示视频封面](docs/media/hodoku-java-234-annotations-preview.png)](https://github.com/user-attachments/assets/c17322c7-f4c5-4b95-954e-4029f3233439)
+[![演示视频封面](docs/media/hodoku-java-234-annotations-preview.png)](https://github.com/LoveMu-498/hodoku-macos/pull/4)
 
 [观看演示](https://github.com/user-attachments/assets/c17322c7-f4c5-4b95-954e-4029f3233439) · 用公开示例题录制 2.3.4 的实际 Swing 界面：在两个色组记录圈、叉，切换到画链工具后原标记仍可见。示例批注不改变题面；M2 参考演示另见 PR #2。
 
